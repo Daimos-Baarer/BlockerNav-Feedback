@@ -1,1 +1,67 @@
-blank_issues_enabled: false
+
+    
+  
+name: Verbesserung vorschlagen
+description: Schlage eine neue Funktion oder Verbesserung für BlockerNav vor.
+title: "[Verbesserung]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Idee!
+        Bitte keine privaten Daten oder persönlichen Standortinformationen eintragen.
+        Diese Meldung ist öffentlich sichtbar.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Zu welchem Bereich gehört dein Vorschlag?
+      options:
+        - Navigation / GPS
+        - Karte / Kartenanzeige
+        - GPX-Import / Routenabgleich
+        - Kreuzungseditor / Blockermarkierungen
+        - Blocker-Sprachausgabe
+        - Normale Sprachnavigation
+        - Android Auto
+        - Offline-Navigation
+        - Routenverwaltung
+        - Bedienung / Design
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: input
+    id: build
+    attributes:
+      label: Welche BlockerNav-Buildnummer verwendest du?
+      description: Optional – die Buildnummer steht auf dem Startbildschirm unter dem Copyright.
+      placeholder: "z. B. Build 1796200000 – 2.12.2026 08:35 Uhr"
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem oder welchen Wunsch hast du?
+      placeholder: Beschreibe deine Situation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Wie stellst du dir die Verbesserung vor?
+      placeholder: Beschreibe möglichst konkret, wie die Funktion arbeiten sollte.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Warum wäre das hilfreich?
+      placeholder: Optional – in welcher Situation würde dir das helfen?
+    validations:
+      required: false
+
+
