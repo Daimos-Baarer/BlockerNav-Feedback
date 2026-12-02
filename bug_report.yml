@@ -1,0 +1,82 @@
+name: Fehler melden
+description: Melde einen Fehler in BlockerNav.
+title: "[Fehler]: "
+labels: ["Bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deinen Test! Bitte keine Passwörter, privaten Daten oder genauen Wohn-/Standortdaten eintragen.
+        Diese Meldung ist öffentlich sichtbar.
+  - type: input
+    id: build
+    attributes:
+      label: BlockerNav-Build
+      description: Steht auf dem Startbildschirm unter dem Copyright.
+      placeholder: "z. B. Build 1796200000 – 2.12.2026 08:35 Uhr"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Smartphone / Gerät
+      placeholder: "z. B. Samsung Galaxy S24"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android-Version
+      placeholder: "z. B. Android 15"
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Betroffener Bereich
+      options:
+        - Navigation / GPS
+        - Karte / Kartenanzeige
+        - GPX-Import / Routenabgleich
+        - Kreuzungseditor / Blockermarkierungen
+        - Blocker-Sprachausgabe
+        - Normale Sprachnavigation
+        - Android Auto
+        - Offline-Navigation
+        - Routenverwaltung
+        - Sonstiges
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Wie lässt sich der Fehler nachstellen?
+      description: Schritte bitte in der richtigen Reihenfolge beschreiben.
+      placeholder: |
+        1. Ich lade ...
+        2. Ich starte ...
+        3. Danach passiert ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Was hätte passieren sollen?
+      placeholder: Erwartetes Verhalten beschreiben.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Was ist stattdessen passiert?
+      placeholder: Tatsächliches Verhalten beschreiben.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshot oder zusätzliche Hinweise
+      description: Vor dem Hochladen persönliche Daten aus Bildern und Logs entfernen.
+      placeholder: Weitere Informationen (optional)
+    validations:
+      required: false
